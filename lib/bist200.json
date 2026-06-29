@@ -1,0 +1,1202 @@
+[
+  {
+    "symbol": "ISBTR",
+    "name": "IS BANKASI (B)",
+    "price": "420.000,00",
+    "change": 5.0
+  },
+  {
+    "symbol": "ASELS",
+    "name": "ASELSAN",
+    "price": "376,75",
+    "change": 5.5
+  },
+  {
+    "symbol": "QNBTR",
+    "name": "QNB BANK",
+    "price": "212,50",
+    "change": -1.2
+  },
+  {
+    "symbol": "ENPRA",
+    "name": "ENPARA BANK",
+    "price": "72,00",
+    "change": 0
+  },
+  {
+    "symbol": "DSTKF",
+    "name": "DESTEK FINANS FAKTORING",
+    "price": "2.600,00",
+    "change": 2.0
+  },
+  {
+    "symbol": "ENKAI",
+    "name": "ENKA INSAAT",
+    "price": "93,80",
+    "change": -2.4
+  },
+  {
+    "symbol": "GARAN",
+    "name": "GARANTI BANKASI",
+    "price": "128,20",
+    "change": -1.7
+  },
+  {
+    "symbol": "KCHOL",
+    "name": "KOC HOLDING",
+    "price": "185,00",
+    "change": -0.9
+  },
+  {
+    "symbol": "TUPRS",
+    "name": "TUPRAS",
+    "price": "234,80",
+    "change": 2.3
+  },
+  {
+    "symbol": "BIMAS",
+    "name": "BIM MAGAZALAR",
+    "price": "380,50",
+    "change": -0.8
+  },
+  {
+    "symbol": "THYAO",
+    "name": "TURK HAVA YOLLARI",
+    "price": "295,50",
+    "change": -0.4
+  },
+  {
+    "symbol": "ISKUR",
+    "name": "IS BANKASI (KUR.)",
+    "price": "2.915.000,00",
+    "change": 0
+  },
+  {
+    "symbol": "AKBNK",
+    "name": "AKBANK",
+    "price": "66,10",
+    "change": -1.6
+  },
+  {
+    "symbol": "ISCTR",
+    "name": "IS BANKASI (C)",
+    "price": "13,73",
+    "change": -0.7
+  },
+  {
+    "symbol": "ASTOR",
+    "name": "ASTOR ENERJI",
+    "price": "285,00",
+    "change": -4.7
+  },
+  {
+    "symbol": "VAKBN",
+    "name": "VAKIFLAR BANKASI",
+    "price": "31,58",
+    "change": -3.1
+  },
+  {
+    "symbol": "HALKB",
+    "name": "T. HALK BANKASI",
+    "price": "45,24",
+    "change": -3.0
+  },
+  {
+    "symbol": "FROTO",
+    "name": "FORD OTOSAN",
+    "price": "87,45",
+    "change": 1.3
+  },
+  {
+    "symbol": "YKBNK",
+    "name": "YAPI VE KREDI BANK.",
+    "price": "34,80",
+    "change": -2.1
+  },
+  {
+    "symbol": "HEDEF",
+    "name": "HEDEF HOLDING",
+    "price": "114,70",
+    "change": 4.3
+  },
+  {
+    "symbol": "EREGL",
+    "name": "EREGLI DEMIR CELIK",
+    "price": "38,64",
+    "change": 0
+  },
+  {
+    "symbol": "KTLEV",
+    "name": "KATILIMEVIM TAS. FIN.",
+    "price": "161,00",
+    "change": 0.6
+  },
+  {
+    "symbol": "CCOLA",
+    "name": "COCA COLA ICECEK",
+    "price": "79,10",
+    "change": 1.0
+  },
+  {
+    "symbol": "TCELL",
+    "name": "TURKCELL",
+    "price": "104,60",
+    "change": -0.9
+  },
+  {
+    "symbol": "TTKOM",
+    "name": "TURK TELEKOM",
+    "price": "61,25",
+    "change": -2.6
+  },
+  {
+    "symbol": "SAHOL",
+    "name": "SABANCI HOLDING",
+    "price": "91,15",
+    "change": -0.1
+  },
+  {
+    "symbol": "GUBRF",
+    "name": "GUBRE FABRIK.",
+    "price": "470,25",
+    "change": -1.9
+  },
+  {
+    "symbol": "MAGEN",
+    "name": "MARGUN ENERJI",
+    "price": "37,10",
+    "change": -10.0
+  },
+  {
+    "symbol": "ISDMR",
+    "name": "ISKENDERUN DEMIR CELIK",
+    "price": "60,55",
+    "change": -4.3
+  },
+  {
+    "symbol": "TOASO",
+    "name": "TOFAS OTO. FAB.",
+    "price": "290,00",
+    "change": -1.7
+  },
+  {
+    "symbol": "TERA",
+    "name": "TERA YATIRIM MENKUL DEGERLER",
+    "price": "204,10",
+    "change": 2.0
+  },
+  {
+    "symbol": "KLRHO",
+    "name": "KILER HOLDING",
+    "price": "95,00",
+    "change": -5.5
+  },
+  {
+    "symbol": "ODINE",
+    "name": "ODINE TEKNOLOJI",
+    "price": "1.500,00",
+    "change": 5.6
+  },
+  {
+    "symbol": "TRALT",
+    "name": "TURK ALTIN ISLETMELERI",
+    "price": "43,00",
+    "change": -1.9
+  },
+  {
+    "symbol": "SISE",
+    "name": "SISE CAM",
+    "price": "44,20",
+    "change": -0.3
+  },
+  {
+    "symbol": "KENT",
+    "name": "KENT GIDA",
+    "price": "378,25",
+    "change": -0.9
+  },
+  {
+    "symbol": "ENJSA",
+    "name": "ENERJISA ENERJI",
+    "price": "104,30",
+    "change": -1.3
+  },
+  {
+    "symbol": "TURSG",
+    "name": "TURKIYE SIGORTA",
+    "price": "12,56",
+    "change": 0.1
+  },
+  {
+    "symbol": "PKENT",
+    "name": "PETROKENT TURIZM",
+    "price": "149,80",
+    "change": 0.1
+  },
+  {
+    "symbol": "SASA",
+    "name": "SASA POLYESTER",
+    "price": "2,50",
+    "change": 0
+  },
+  {
+    "symbol": "KRDMB",
+    "name": "KARDEMIR (B)",
+    "price": "113,00",
+    "change": 1.3
+  },
+  {
+    "symbol": "MGROS",
+    "name": "MIGROS TICARET",
+    "price": "668,00",
+    "change": -0.9
+  },
+  {
+    "symbol": "INVES",
+    "name": "INVESTCO HOLDING",
+    "price": "645,00",
+    "change": -0.2
+  },
+  {
+    "symbol": "AEFES",
+    "name": "ANADOLU EFES",
+    "price": "19,96",
+    "change": -1.7
+  },
+  {
+    "symbol": "DOCO",
+    "name": "DO-CO",
+    "price": "9.897,50",
+    "change": 3.1
+  },
+  {
+    "symbol": "OYAKC",
+    "name": "OYAK CIMENTO",
+    "price": "21,02",
+    "change": 0.9
+  },
+  {
+    "symbol": "QNBFK",
+    "name": "QNB FINANSAL KIRALAMA",
+    "price": "37,06",
+    "change": -0.1
+  },
+  {
+    "symbol": "AKSEN",
+    "name": "AKSA ENERJI",
+    "price": "76,65",
+    "change": -0.7
+  },
+  {
+    "symbol": "OZATD",
+    "name": "OZATA DENIZCILIK",
+    "price": "1.494,00",
+    "change": -0.5
+  },
+  {
+    "symbol": "LIDER",
+    "name": "LDR TURIZM",
+    "price": "117,30",
+    "change": -4.6
+  },
+  {
+    "symbol": "TAVHL",
+    "name": "TAV HAVALIMANLARI",
+    "price": "260,50",
+    "change": 1.4
+  },
+  {
+    "symbol": "KLNMA",
+    "name": "T. KALKINMA BANK.",
+    "price": "9,00",
+    "change": -3.1
+  },
+  {
+    "symbol": "TRGYO",
+    "name": "TORUNLAR GMYO",
+    "price": "98,95",
+    "change": -1.1
+  },
+  {
+    "symbol": "MPARK",
+    "name": "MLP SAGLIK",
+    "price": "446,00",
+    "change": -0.8
+  },
+  {
+    "symbol": "PGSUS",
+    "name": "PEGASUS",
+    "price": "166,80",
+    "change": -1.2
+  },
+  {
+    "symbol": "AHGAZ",
+    "name": "AHLATCI DOGALGAZ",
+    "price": "31,34",
+    "change": -0.8
+  },
+  {
+    "symbol": "RALYH",
+    "name": "RAL YATIRIM HOLDING",
+    "price": "255,00",
+    "change": 4.5
+  },
+  {
+    "symbol": "AGHOL",
+    "name": "ANADOLU GRUBU HOLDING",
+    "price": "32,28",
+    "change": -1.2
+  },
+  {
+    "symbol": "ENERY",
+    "name": "ENERYA ENERJI",
+    "price": "8,52",
+    "change": 0.6
+  },
+  {
+    "symbol": "PASEU",
+    "name": "PASIFIK EURASIA LOJISTIK",
+    "price": "117,00",
+    "change": 4.5
+  },
+  {
+    "symbol": "ZRGYO",
+    "name": "ZIRAAT GMYO",
+    "price": "17,17",
+    "change": 0.8
+  },
+  {
+    "symbol": "LYDHO",
+    "name": "LYDIA HOLDING",
+    "price": "183,30",
+    "change": 0.7
+  },
+  {
+    "symbol": "EKGYO",
+    "name": "EMLAK KONUT GMYO",
+    "price": "19,09",
+    "change": -0.6
+  },
+  {
+    "symbol": "TABGD",
+    "name": "TAB GIDA",
+    "price": "270,00",
+    "change": -3.9
+  },
+  {
+    "symbol": "BRSAN",
+    "name": "BORUSAN BORU SANAYI",
+    "price": "619,00",
+    "change": 3.5
+  },
+  {
+    "symbol": "ARCLK",
+    "name": "ARCELIK",
+    "price": "102,00",
+    "change": -0.5
+  },
+  {
+    "symbol": "PEKGY",
+    "name": "PEKER GMYO",
+    "price": "12,15",
+    "change": 1.1
+  },
+  {
+    "symbol": "CVKMD",
+    "name": "CVK MADEN",
+    "price": "41,10",
+    "change": -2.4
+  },
+  {
+    "symbol": "SELEC",
+    "name": "SELCUK ECZA DEPOSU",
+    "price": "102,50",
+    "change": 6.3
+  },
+  {
+    "symbol": "IEYHO",
+    "name": "ISIKLAR ENERJI YAPI HOL.",
+    "price": "122,40",
+    "change": 0.5
+  },
+  {
+    "symbol": "RGYAS",
+    "name": "RONESANS GAYRIMENKUL YAT.",
+    "price": "197,80",
+    "change": -0.8
+  },
+  {
+    "symbol": "RYGYO",
+    "name": "REYSAS GMYO",
+    "price": "32,14",
+    "change": -0.7
+  },
+  {
+    "symbol": "BSOKE",
+    "name": "BATISOKE CIMENTO",
+    "price": "33,38",
+    "change": 0.5
+  },
+  {
+    "symbol": "ECILC",
+    "name": "ECZACIBASI ILAC",
+    "price": "82,60",
+    "change": -2.0
+  },
+  {
+    "symbol": "DOHOL",
+    "name": "DOGAN HOLDING",
+    "price": "21,80",
+    "change": 1.2
+  },
+  {
+    "symbol": "ISMEN",
+    "name": "IS Y. MEN. DEG.",
+    "price": "35,74",
+    "change": -1.1
+  },
+  {
+    "symbol": "TEHOL",
+    "name": "TERA YATIRIM TEK. HOL.",
+    "price": "31,50",
+    "change": 1.6
+  },
+  {
+    "symbol": "YGGYO",
+    "name": "YENI GIMAT GMYO",
+    "price": "212,40",
+    "change": -2.1
+  },
+  {
+    "symbol": "UFUK",
+    "name": "UFUK YATIRIM",
+    "price": "1.306,00",
+    "change": -3.8
+  },
+  {
+    "symbol": "ANSGR",
+    "name": "ANADOLU SIGORTA",
+    "price": "27,32",
+    "change": 0.4
+  },
+  {
+    "symbol": "BRYAT",
+    "name": "BORUSAN YAT. PAZ.",
+    "price": "1.989,00",
+    "change": 0.1
+  },
+  {
+    "symbol": "PETKM",
+    "name": "PETKIM",
+    "price": "19,95",
+    "change": -1.3
+  },
+  {
+    "symbol": "AYGAZ",
+    "name": "AYGAZ",
+    "price": "229,60",
+    "change": 0.5
+  },
+  {
+    "symbol": "GLRMK",
+    "name": "GULERMAK AGIR SANAYI",
+    "price": "170,00",
+    "change": -2.1
+  },
+  {
+    "symbol": "EUPWR",
+    "name": "EUROPOWER ENERJI",
+    "price": "96,60",
+    "change": 10.0
+  },
+  {
+    "symbol": "TKFEN",
+    "name": "TEKFEN HOLDING",
+    "price": "136,90",
+    "change": -5.2
+  },
+  {
+    "symbol": "CIMSA",
+    "name": "CIMSA",
+    "price": "49,32",
+    "change": -0.4
+  },
+  {
+    "symbol": "TRHOL",
+    "name": "TERA FINANSAL YAT. HOL.",
+    "price": "1.680,00",
+    "change": -0.9
+  },
+  {
+    "symbol": "KRDMD",
+    "name": "KARDEMIR (D)",
+    "price": "38,08",
+    "change": -2.6
+  },
+  {
+    "symbol": "TTRAK",
+    "name": "TURK TRAKTOR",
+    "price": "435,00",
+    "change": -1.3
+  },
+  {
+    "symbol": "RYSAS",
+    "name": "REYSAS LOJISTIK",
+    "price": "25,94",
+    "change": 0.9
+  },
+  {
+    "symbol": "OTKAR",
+    "name": "OTOKAR",
+    "price": "353,75",
+    "change": -2.1
+  },
+  {
+    "symbol": "TBORG",
+    "name": "T.TUBORG",
+    "price": "135,10",
+    "change": -0.3
+  },
+  {
+    "symbol": "ANHYT",
+    "name": "ANADOLU HAYAT EMEK.",
+    "price": "101,40",
+    "change": -1.3
+  },
+  {
+    "symbol": "AKCNS",
+    "name": "AKCANSA",
+    "price": "215,20",
+    "change": 3.5
+  },
+  {
+    "symbol": "KRDMA",
+    "name": "KARDEMIR (A)",
+    "price": "40,02",
+    "change": 1.1
+  },
+  {
+    "symbol": "ULKER",
+    "name": "ULKER BISKUVI",
+    "price": "114,50",
+    "change": -0.9
+  },
+  {
+    "symbol": "CWENE",
+    "name": "CW ENERJI",
+    "price": "36,70",
+    "change": -1.0
+  },
+  {
+    "symbol": "GENIL",
+    "name": "GEN ILAC",
+    "price": "8,18",
+    "change": -1.6
+  },
+  {
+    "symbol": "AKFIS",
+    "name": "AKFEN INSAAT",
+    "price": "64,80",
+    "change": 1.9
+  },
+  {
+    "symbol": "TRMET",
+    "name": "TR ANADOLU METAL MADENCILIK",
+    "price": "108,00",
+    "change": -5.2
+  },
+  {
+    "symbol": "ALARK",
+    "name": "ALARKO HOLDING",
+    "price": "105,90",
+    "change": 1.3
+  },
+  {
+    "symbol": "GUNDG",
+    "name": "GUNDOGDU GIDA",
+    "price": "1.240,00",
+    "change": -4.8
+  },
+  {
+    "symbol": "AGESA",
+    "name": "AGESA HAYAT EMEKLILIK",
+    "price": "247,00",
+    "change": 0.4
+  },
+  {
+    "symbol": "DOAS",
+    "name": "DOGUS OTOMOTIV",
+    "price": "200,90",
+    "change": 5.5
+  },
+  {
+    "symbol": "AKSA",
+    "name": "AKSA",
+    "price": "10,78",
+    "change": -2.3
+  },
+  {
+    "symbol": "VERUS",
+    "name": "VERUSA HOLDING",
+    "price": "600,00",
+    "change": -1.0
+  },
+  {
+    "symbol": "CLEBI",
+    "name": "CELEBI",
+    "price": "1.612,00",
+    "change": -0.4
+  },
+  {
+    "symbol": "ALKLC",
+    "name": "ALTINKILIC GIDA VE SUT",
+    "price": "324,75",
+    "change": -4.7
+  },
+  {
+    "symbol": "YEOTK",
+    "name": "YEO TEKNOLOJI ENERJI",
+    "price": "111,70",
+    "change": 3.4
+  },
+  {
+    "symbol": "ECZYT",
+    "name": "ECZACIBASI YATIRIM",
+    "price": "348,75",
+    "change": -2.9
+  },
+  {
+    "symbol": "GESAN",
+    "name": "GIRISIM ELEKTRIK SANAYI",
+    "price": "89,65",
+    "change": 2.9
+  },
+  {
+    "symbol": "ARMGD",
+    "name": "ARMADA GIDA",
+    "price": "124,70",
+    "change": -2.9
+  },
+  {
+    "symbol": "BTCIM",
+    "name": "BATI CIMENTO",
+    "price": "5,87",
+    "change": 0.5
+  },
+  {
+    "symbol": "BASGZ",
+    "name": "BASKENT DOGALGAZ GMYO",
+    "price": "48,60",
+    "change": -0.1
+  },
+  {
+    "symbol": "PAHOL",
+    "name": "PASIFIK HOLDING",
+    "price": "1,64",
+    "change": 1.2
+  },
+  {
+    "symbol": "NUHCM",
+    "name": "NUH CIMENTO",
+    "price": "211,80",
+    "change": -1.4
+  },
+  {
+    "symbol": "HEKTS",
+    "name": "HEKTAS",
+    "price": "3,66",
+    "change": -4.2
+  },
+  {
+    "symbol": "SKBNK",
+    "name": "SEKERBANK",
+    "price": "13,30",
+    "change": 1.1
+  },
+  {
+    "symbol": "MAVI",
+    "name": "MAVI GIYIM",
+    "price": "43,54",
+    "change": -2.8
+  },
+  {
+    "symbol": "GRSEL",
+    "name": "GUR-SEL TURIZM TASIMACILIK",
+    "price": "308,00",
+    "change": 0.8
+  },
+  {
+    "symbol": "CEMZY",
+    "name": "CEM ZEYTIN",
+    "price": "13,31",
+    "change": 0.5
+  },
+  {
+    "symbol": "TSKB",
+    "name": "T.S.K.B.",
+    "price": "11,60",
+    "change": 0.7
+  },
+  {
+    "symbol": "ADGYO",
+    "name": "ADRA GMYO",
+    "price": "51,90",
+    "change": -1.5
+  },
+  {
+    "symbol": "KUYAS",
+    "name": "KUYAS YATIRIM",
+    "price": "72,55",
+    "change": -1.0
+  },
+  {
+    "symbol": "RAYSG",
+    "name": "RAY SIGORTA",
+    "price": "204,00",
+    "change": 4.4
+  },
+  {
+    "symbol": "MOGAN",
+    "name": "MOGAN ENERJI",
+    "price": "12,64",
+    "change": -3.5
+  },
+  {
+    "symbol": "LYDYE",
+    "name": "LYDIA YESIL ENERJI",
+    "price": "14.550,00",
+    "change": -2.8
+  },
+  {
+    "symbol": "GLYHO",
+    "name": "GLOBAL YAT. HOLDING",
+    "price": "15,37",
+    "change": -2.5
+  },
+  {
+    "symbol": "SARKY",
+    "name": "SARKUYSAN",
+    "price": "28,02",
+    "change": -1.1
+  },
+  {
+    "symbol": "BRISA",
+    "name": "BRISA",
+    "price": "90,80",
+    "change": 0.2
+  },
+  {
+    "symbol": "IZENR",
+    "name": "IZDEMIR ENERJI",
+    "price": "10,00",
+    "change": -0.9
+  },
+  {
+    "symbol": "ARASE",
+    "name": "DOGU ARAS ENERJI",
+    "price": "111,70",
+    "change": -3.0
+  },
+  {
+    "symbol": "SOKM",
+    "name": "SOK MARKETLER TICARET",
+    "price": "48,80",
+    "change": 0.6
+  },
+  {
+    "symbol": "TCKRC",
+    "name": "KIRAC GALVANIZ",
+    "price": "142,60",
+    "change": -3.0
+  },
+  {
+    "symbol": "CMENT",
+    "name": "CIMENTAS",
+    "price": "293,00",
+    "change": -0.7
+  },
+  {
+    "symbol": "ULUSE",
+    "name": "ULUSOY ELEKTRIK",
+    "price": "307,00",
+    "change": -4.3
+  },
+  {
+    "symbol": "GRTHO",
+    "name": "GRAINTURK HOLDING",
+    "price": "223,70",
+    "change": 8.8
+  },
+  {
+    "symbol": "KLYPV",
+    "name": "KALYON GUNES TEKNOLOJILERI",
+    "price": "59,30",
+    "change": -0.8
+  },
+  {
+    "symbol": "AKFYE",
+    "name": "AKFEN YEN. ENERJI",
+    "price": "26,58",
+    "change": -1.6
+  },
+  {
+    "symbol": "ANELE",
+    "name": "ANEL ELEKTRIK",
+    "price": "103,50",
+    "change": 7.8
+  },
+  {
+    "symbol": "DAPGM",
+    "name": "DAP GAYRIMENKUL",
+    "price": "11,44",
+    "change": -3.1
+  },
+  {
+    "symbol": "FENER",
+    "name": "FENERBAHCE FUTBOL",
+    "price": "3,31",
+    "change": -4.9
+  },
+  {
+    "symbol": "AVPGY",
+    "name": "AVRUPAKENT GMYO",
+    "price": "58,70",
+    "change": -0.1
+  },
+  {
+    "symbol": "KCAER",
+    "name": "KOCAER CELIK",
+    "price": "14,40",
+    "change": -2.4
+  },
+  {
+    "symbol": "DOFRB",
+    "name": "DOF ROBOTIK",
+    "price": "164,00",
+    "change": -2.0
+  },
+  {
+    "symbol": "EFOR",
+    "name": "EFOR YATIRIM",
+    "price": "13,10",
+    "change": 2.7
+  },
+  {
+    "symbol": "ESCAR",
+    "name": "ESCAR FILO",
+    "price": "47,36",
+    "change": -0.6
+  },
+  {
+    "symbol": "MIATK",
+    "name": "MIA TEKNOLOJI",
+    "price": "46,90",
+    "change": 0.2
+  },
+  {
+    "symbol": "BIGEN",
+    "name": "BIRLESIM GRUP ENERJI",
+    "price": "48,42",
+    "change": -10.0
+  },
+  {
+    "symbol": "OBAMS",
+    "name": "OBA MAKARNACILIK",
+    "price": "6,92",
+    "change": -0.6
+  },
+  {
+    "symbol": "HLGYO",
+    "name": "HALK GMYO",
+    "price": "6,21",
+    "change": 0.3
+  },
+  {
+    "symbol": "ICBCT",
+    "name": "ICBC TURKEY BANK",
+    "price": "19,34",
+    "change": -5.1
+  },
+  {
+    "symbol": "AKSGY",
+    "name": "AKIS GMYO",
+    "price": "9,16",
+    "change": 0
+  },
+  {
+    "symbol": "EGPRO",
+    "name": "EGE PROFIL",
+    "price": "36,74",
+    "change": -1.3
+  },
+  {
+    "symbol": "PSGYO",
+    "name": "PASIFIK GMYO",
+    "price": "3,27",
+    "change": 0
+  },
+  {
+    "symbol": "TRENJ",
+    "name": "TR DOGAL ENERJI",
+    "price": "83,00",
+    "change": -4.2
+  },
+  {
+    "symbol": "NETCD",
+    "name": "NETCAD YAZILIM",
+    "price": "186,00",
+    "change": -0.1
+  },
+  {
+    "symbol": "SMRTG",
+    "name": "SMART GUNES ENERJISI TEK.",
+    "price": "11,36",
+    "change": 2.3
+  },
+  {
+    "symbol": "ECOGR",
+    "name": "ECOGREEN ENERJI",
+    "price": "37,90",
+    "change": -0.5
+  },
+  {
+    "symbol": "SVGYO",
+    "name": "SAVUR GMYO",
+    "price": "19,90",
+    "change": -1.1
+  },
+  {
+    "symbol": "LILAK",
+    "name": "LILA KAGIT",
+    "price": "34,64",
+    "change": -1.9
+  },
+  {
+    "symbol": "MEGMT",
+    "name": "MEGA METAL",
+    "price": "84,55",
+    "change": 3.6
+  },
+  {
+    "symbol": "ALBRK",
+    "name": "ALBARAKA TURK",
+    "price": "7,90",
+    "change": -1.5
+  },
+  {
+    "symbol": "ALFAS",
+    "name": "ALFA SOLAR ENERJI",
+    "price": "62,25",
+    "change": -1.7
+  },
+  {
+    "symbol": "ISGYO",
+    "name": "IS GMYO",
+    "price": "20,30",
+    "change": -0.5
+  },
+  {
+    "symbol": "BINBN",
+    "name": "BIN ULASIM TEKNOLOJILERI",
+    "price": "175,00",
+    "change": -0.1
+  },
+  {
+    "symbol": "ISKPL",
+    "name": "ISIK PLASTIK",
+    "price": "11,10",
+    "change": -10.0
+  },
+  {
+    "symbol": "POLTK",
+    "name": "POLITEKNIK METAL",
+    "price": "4.877,50",
+    "change": -1.5
+  },
+  {
+    "symbol": "LMKDC",
+    "name": "LIMAK DOGU ANADOLU",
+    "price": "29,10",
+    "change": -2.0
+  },
+  {
+    "symbol": "ENTRA",
+    "name": "IC ENTERRA YEN. ENERJI",
+    "price": "4,63",
+    "change": -2.5
+  },
+  {
+    "symbol": "KONYA",
+    "name": "KONYA CIMENTO",
+    "price": "3.685,00",
+    "change": -2.3
+  },
+  {
+    "symbol": "ARDYZ",
+    "name": "ARD BILISIM TEKNOLOJILERI",
+    "price": "58,85",
+    "change": -3.8
+  },
+  {
+    "symbol": "OZKGY",
+    "name": "OZAK GMYO",
+    "price": "14,14",
+    "change": -0.8
+  },
+  {
+    "symbol": "MCARD",
+    "name": "METROPAL KURUMSAL HIZMETLER",
+    "price": "190,00",
+    "change": -0.9
+  },
+  {
+    "symbol": "EGEEN",
+    "name": "EGE ENDUSTRI",
+    "price": "5.667,50",
+    "change": -1.5
+  },
+  {
+    "symbol": "SNPAM",
+    "name": "SONMEZ PAMUKLU",
+    "price": "21,54",
+    "change": -2.3
+  },
+  {
+    "symbol": "AYDEM",
+    "name": "AYDEM ENERJI",
+    "price": "26,02",
+    "change": -0.1
+  },
+  {
+    "symbol": "FZLGY",
+    "name": "FUZUL GMYO",
+    "price": "16,20",
+    "change": 2.6
+  },
+  {
+    "symbol": "NTHOL",
+    "name": "NET HOLDING",
+    "price": "40,06",
+    "change": -0.1
+  },
+  {
+    "symbol": "BFREN",
+    "name": "BOSCH FREN SISTEMLERI",
+    "price": "136,70",
+    "change": -1.2
+  },
+  {
+    "symbol": "ALTNY",
+    "name": "ALTINAY SAVUNMA",
+    "price": "15,97",
+    "change": 0.4
+  },
+  {
+    "symbol": "CRFSA",
+    "name": "CARREFOURSA",
+    "price": "149,20",
+    "change": -2.4
+  },
+  {
+    "symbol": "MRSHL",
+    "name": "MARSHALL",
+    "price": "1.497,00",
+    "change": -1.8
+  },
+  {
+    "symbol": "KORDS",
+    "name": "KORDSA TEKNIK TEKSTIL",
+    "price": "84,45",
+    "change": 10.0
+  },
+  {
+    "symbol": "PATEK",
+    "name": "PASIFIK TEKNOLOJI",
+    "price": "23,78",
+    "change": 1.0
+  },
+  {
+    "symbol": "TATEN",
+    "name": "TATLIPINAR ENERJI URETIM",
+    "price": "13,32",
+    "change": -1.3
+  },
+  {
+    "symbol": "SUNTK",
+    "name": "SUN TEKSTIL",
+    "price": "30,72",
+    "change": -1.6
+  },
+  {
+    "symbol": "MOBTL",
+    "name": "MOBILTEL ILETISIM",
+    "price": "15,43",
+    "change": -3.6
+  },
+  {
+    "symbol": "BARMA",
+    "name": "BAREM AMBALAJ",
+    "price": "67,15",
+    "change": 1.7
+  },
+  {
+    "symbol": "MEYSU",
+    "name": "MEYSU GIDA",
+    "price": "16,85",
+    "change": -3.8
+  },
+  {
+    "symbol": "ZOREN",
+    "name": "ZORLU ENERJI",
+    "price": "2,91",
+    "change": -0.7
+  },
+  {
+    "symbol": "AHSGY",
+    "name": "AHES GMYO",
+    "price": "18,96",
+    "change": -3.8
+  },
+  {
+    "symbol": "CANTE",
+    "name": "CAN2 TERMIK",
+    "price": "1,46",
+    "change": -2.7
+  },
+  {
+    "symbol": "ASUZU",
+    "name": "ANADOLU ISUZU",
+    "price": "61,55",
+    "change": -0.9
+  },
+  {
+    "symbol": "POLHO",
+    "name": "POLISAN HOLDING",
+    "price": "20,10",
+    "change": -0.6
+  },
+  {
+    "symbol": "LOGO",
+    "name": "LOGO YAZILIM",
+    "price": "142,00",
+    "change": -2.3
+  },
+  {
+    "symbol": "BANVT",
+    "name": "BANVIT",
+    "price": "154,30",
+    "change": -0.4
+  },
+  {
+    "symbol": "DMRGD",
+    "name": "DMR UNLU MAMULLER",
+    "price": "9,85",
+    "change": -4.6
+  },
+  {
+    "symbol": "GEREL",
+    "name": "GERSAN ELEKTRIK",
+    "price": "42,02",
+    "change": 1.3
+  }
+]
